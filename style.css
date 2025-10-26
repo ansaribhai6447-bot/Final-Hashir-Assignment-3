@@ -1,0 +1,116 @@
+@font-face {
+    font-family: Hashir;
+    src: url("Poppins,Raleway/Poppins/Poppins-Regular.ttf"),
+         url("Poppins,Raleway/Raleway/static/Raleway-Regular.ttf");
+}
+
+@font-face {
+    font-family: Hashir2;
+    src: url("Poppins,Raleway/Raleway/static/Raleway-Regular.ttf"),
+         url("Poppins,Raleway/Poppins/Poppins-Regular.ttf");
+}
+
+body {
+    background: linear-gradient(#07038f, #081b98c3);
+    font-family: Hashir;
+    margin: 17px;
+    border-radius: 1px;
+    box-shadow: 0.1px 0.1px 3px rgba(19, 15, 15, 0.304);
+    max-width: 100%;
+    min-width: 50%;
+    min-height: 50%;
+    max-height: 100%;
+    overflow: auto;
+}
+
+.full {
+    border: 11px solid #5f04e6ba;
+    max-width: 100%;
+    min-width: 50%;
+    min-height: 50%;
+    max-height: 100%;
+}
+
+* {
+    margin: 0;
+}
+
+h1 {
+    text-transform: uppercase;
+    padding-top: 50px;
+    font-size: 44px;
+    text-align: center;
+    margin-bottom: 10px;
+    color: aliceblue;
+}
+
+p {
+    margin: 0 270px 45px;
+    text-align: center;
+    letter-spacing: 0.8px;
+    font-size: 20px;
+    line-height: 1.5;
+    color: aliceblue;
+}
+
+.a {
+    text-align: center;
+}
+
+form {
+    gap: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+input,
+textarea {
+    outline: none;
+    resize: none;
+    color: #fcfcfcf9;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #c9dadc;
+    padding: 13px;
+    margin-bottom: 40px;
+    width: 70%;
+    font-size: 20px;
+}
+
+::placeholder {
+    color: #e0e6e6;
+    opacity: 1;
+    text-align: left;
+}
+
+#a {
+    background-color: #091db4;
+}
+
+button {
+    width: 180px;
+    margin: auto;
+    background-color: #08038f3f;
+    color: aliceblue;
+    font-size: 25px;
+    padding: 13px;
+    border: 1px solid aliceblue;
+    border-radius: 1px;
+    margin-bottom: 69px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ffffffd5;
+    color: #08038f;
+}
+
+input:focus {
+    background-color: #fff;
+    color: black;
+}
+
+button:active {
+    color: white;
+}
